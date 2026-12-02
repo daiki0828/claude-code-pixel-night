@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-pixel-night",
+  "owner": { "name": "daiki0828" },
+  "plugins": [
+    {
+      "name": "pixel-night",
+      "source": "./",
+      "description": "雨の夜、山あいの田んぼ沿いで蛍光灯に照らされた木造バス待合小屋のドット絵壁紙テーマ"
+    }
+  ]
+}
